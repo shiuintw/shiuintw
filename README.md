@@ -6,7 +6,7 @@ I'm sophomore at National Yung Ming Chiao Tung University, major in Computer Sci
 
 ## Titles
 
-115-1 ... TA. (in the plan)
+115-1 TA of Digital-Circuit-Design
 
 ## Project currently working on but not public.
 
