@@ -1,4 +1,4 @@
-# 👋 Cheng-Yu, Hsu
+# Cheng-Yu, Hsu
 
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,python,java,mysql,verilog&theme=dark)](https://skillicons.dev)
 
@@ -6,12 +6,12 @@ I'm sophomore at National Yung Ming Chiao Tung University, major in Computer Sci
 
 ## Titles
 
-115-1 ... TA. (in the plan)
+1. 115-1 NYCU Digital Circuit Lab TA.
+2. Need more... ...
 
 ## Project currently working on but not public.
 
-1. Domain-Specific Accelerator(DSA) on RISC-V CPU Aquila
-2. Some component optimizations on RISC-V CPU Aquila
+1. Component design on RISC-V CPU Aquila
 
 ## Building Softwares For Baremetal.
 
