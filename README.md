@@ -8,7 +8,10 @@ Currently learning digital integrated circuit and computer architecture.
 ## Titles
 
 1. 115-1 NYCU Digital Circuit Lab TA.
-2. Need more... ...
+
+## Awards
+
+>Hidden. Update later...
 
 ## Project currently working on
 
